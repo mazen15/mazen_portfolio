@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-950 text-gray-200;
+}
+
+:root {
+  --accent: #6366f1;
+}
+
+.glow {
+  box-shadow: 0 0 40px rgba(99,102,241,0.4);
+}
